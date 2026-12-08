@@ -3,11 +3,11 @@
 ## Thong tin nhom
 
 - Ten nhom: Nhom05
-- Level va ca: L2, ca sang (class-a)
-- Ma goi de: class-a-student
+- Level va ca: L2, ca chieu (class-b)
+- Ma goi de: class-b-student
 - URL fork: https://github.com/VinUni-AI20k/K5-L2-DAY22-Nhom05-OMS
 
-## Thanh vien
+## Thành viên
 
 | STT | Ho ten | MSSV | Vai tro va phan viec |
 |---:|---|---|---|

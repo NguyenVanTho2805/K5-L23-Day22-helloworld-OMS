@@ -1,8 +1,10 @@
 image,issue,status,reason,reviewer
-d22_d02.jpg,child S3 can_review=false trong ban before,fixed,Tre ngoi tren ghe so sinh xac nhan age=child. Theo guideline phai bat can_review=true. Da sua trong ban after,Luc
-d22_d05.jpg,child S3 can_review=false trong ban before,fixed,Tre ngoi tren ghe tre xac nhan age=child. Theo guideline phai bat can_review=true. Da sua trong ban after,Luc
-d22_d02.jpg,adult S5 belt=fastened trong ban before nhung khong co bang chung,fixed,Khong thay day cheo vai-hong ro rang trong anh. Theo guideline: thieu bang chung thi dat unknown. Da sua tu fastened thanh unknown,Luc
-d22_d01.jpg,hai ban gan doc lap (Minh va Tho) nhat tri OMS d22_d01,confirmed,Ca hai nhan dien 2 person S3 va S5 voi cung thuoc tinh. Khong co bat dong,Luc
-d22_d01.jpg,hai person S3 va S5 belt=unknown,confirmed,Anh toi khong du anh sang de xac dinh day an toan. Giu unknown theo guideline,Luc
-d22_d06.jpg,anh trong khong co annotation,confirmed,Bang ghe sau trong hoan toan. Khong co person child_seat hay item. De trong la dung,Luc
-d22_d03.jpg,child_seat S3 khong co tre ngoi,confirmed,Ghe tre trong van can gan child_seat theo guideline. Khong them person vi khong co nguoi,Luc
+d22_wb04.jpg,child S3 can_review=false trong ban before,fixed,Tre ngoi tren ghe tre xac nhan age=child. Theo guideline phai bat can_review=true. Da sua trong ban after,Luc
+d22_wb08.jpg,child S3 can_review=false trong ban before,fixed,Tre ngoi tren ghe tre (ao xanh) xac nhan age=child. Theo guideline phai bat can_review=true. Da sua trong ban after,Luc
+d22_wb13.jpg,thieu person box cho tre trong child_seat S3,fixed,Anh co tre nho nam trong ghe so sinh S3 (nhin thay chan va co the). Luong bo sot khi sua prelabel. Da them person child S3 va skeleton pose trong ban after,Luc
+d22_wb17.jpg,child S3 can_review=false trong ban before,fixed,Tre ngoi tren ghe tre (ao trang jeans) xac nhan age=child. Theo guideline phai bat can_review=true. Da sua trong ban after,Luc
+d22_wb08.jpg,hai ban gan doc lap (Minh va Tho) nhat tri OMS wb08,confirmed,Ca hai nhan dien 2 person S3 child va S5 child voi cung thuoc tinh va child_seat S3. Khong co bat dong,Luc
+d22_wb11.jpg,hai ban gan doc lap (Luong va Tho) nhat tri OMS wb11,confirmed,Ca hai nhan dien 2 person S3 va S5 adult. Khong co bat dong. Luu y: Luong da sua seat S1 thanh S3 tu prelabel,Luc
+d22_wb13.jpg,hai ban gan doc lap (Luong va Tho) nhat tri OMS wb13,confirmed,Ca hai nhan dien child_seat S3 va item S5. Tho cung phat hien thieu person — xac nhan voi Luc,Luc
+d22_wb15.jpg,hai ban gan doc lap (Luong va Tho) nhat tri OMS wb15,confirmed,Ca hai nhan dien person S3 adult va person S5 child voi child_seat S5. Khong co bat dong,Luc
+d22_wb17.jpg,hai ban gan doc lap (Luong va Tho) nhat tri OMS wb17,confirmed,Ca hai nhan dien person S3 child voi child_seat S3 va child_seat S5 trong. Khong co bat dong,Luc

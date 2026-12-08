@@ -5,7 +5,7 @@
 - Ten nhom: Nhom05
 - Level va ca: L2, ca chieu (class-b)
 - Ma goi de: class-b-student
-- URL fork: [https://github.com/VinUni-AI20k/K5-L2-DAY22-Nhom05-OMS](https://github.com/NguyenVanTho2805/K5-L23-Day22-helloworld-OMS.git)
+- URL fork: https://github.com/NguyenVanTho2805/K5-L23-Day22-helloworld-OMS.git
 
 ## Thành viên
 

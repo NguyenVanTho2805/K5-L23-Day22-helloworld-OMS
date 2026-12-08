@@ -1,0 +1,8 @@
+image,issue,status,reason,reviewer
+d22_d02.jpg,child S3 can_review=false trong ban before,fixed,Tre ngoi tren ghe so sinh xac nhan age=child. Theo guideline phai bat can_review=true. Da sua trong ban after,Luc
+d22_d05.jpg,child S3 can_review=false trong ban before,fixed,Tre ngoi tren ghe tre xac nhan age=child. Theo guideline phai bat can_review=true. Da sua trong ban after,Luc
+d22_d02.jpg,adult S5 belt=fastened trong ban before nhung khong co bang chung,fixed,Khong thay day cheo vai-hong ro rang trong anh. Theo guideline: thieu bang chung thi dat unknown. Da sua tu fastened thanh unknown,Luc
+d22_d01.jpg,hai ban gan doc lap (Minh va Tho) nhat tri OMS d22_d01,confirmed,Ca hai nhan dien 2 person S3 va S5 voi cung thuoc tinh. Khong co bat dong,Luc
+d22_d01.jpg,hai person S3 va S5 belt=unknown,confirmed,Anh toi khong du anh sang de xac dinh day an toan. Giu unknown theo guideline,Luc
+d22_d06.jpg,anh trong khong co annotation,confirmed,Bang ghe sau trong hoan toan. Khong co person child_seat hay item. De trong la dung,Luc
+d22_d03.jpg,child_seat S3 khong co tre ngoi,confirmed,Ghe tre trong van can gan child_seat theo guideline. Khong them person vi khong co nguoi,Luc
